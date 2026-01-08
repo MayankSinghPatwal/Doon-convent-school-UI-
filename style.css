@@ -1,0 +1,729 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    height: 70px; /* fixed height for calculation */
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 55px;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.nav-button a {
+    background-color: #4a4f5c;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* ================= HERO FULL SCREEN ================= */
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* HERO TEXT */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: white;
+    line-height: 1.3;
+    max-width: 550px;
+}
+
+/* MAIN HERO TEXT */
+.hero-content p {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* HIGHLIGHT SCHOOL NAME */
+.hero-content strong {
+    color: #FFD43B;    /* Yellow highlight like design */
+    font-weight: 700;
+}
+
+/* QUOTE */
+.hero-quote {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    margin-top: 10px;
+    display: block;
+}
+
+/* Make text readable over image */
+.hero-content {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+
+
+
+
+/* ================= ROOTED INTRO ================= */
+
+.rooted-page {
+    background-color: #fff;
+    width: 100%;
+    padding: 60px 20px;
+}
+
+
+.rooted-intro {
+    background-color: #ffffff;
+    padding: 60px 20px;
+}
+
+.rooted-intro p {
+    max-width: 1300px;
+    margin: auto;
+    text-align: center;
+    font-size: 23px;
+    line-height: 1.6;
+    color: #222;
+}
+
+/* ================= ROOTED DETAILS ================= */
+.rooted-details {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 10px;
+
+    display: flex;
+    gap: 40px;
+}
+
+/* Left text */
+.rooted-text {
+    flex: 1;
+}
+
+.rooted-text h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.rooted-text p {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.rooted-text ul {
+    padding-left: 20px;
+}
+
+.rooted-text li {
+    margin-bottom: 8px;
+    font-size: 23px;
+}
+
+
+.rooted-image {
+    flex: 1;
+    max-height: 300px;        
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;         
+}
+
+
+.rooted-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       
+}
+
+
+/* ================= RED IMAGE BLOCK ================= */
+.learning-pillars {
+    width: 100%;
+    min-height: 400px;
+
+    padding: 50px 50px; /* space so text doesn't touch border */
+    padding-bottom: 60px;
+
+    background-image: url("images/red-block.jpg");
+    background-size: contain;            /* IMPORTANT */
+    background-repeat: no-repeat;
+    background-position:  center;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+
+.pillars-content {
+    width: 100%;
+    max-width: 1250px;   /* WIDER like reference */
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.pillar {
+    flex: 1;
+    padding: 0 18px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Vertical dotted divider (NOT for last pillar) */
+.pillar:not(:last-child) {
+    border-right: 2px dotted rgba(255, 255, 255, 0.7);
+}
+
+.pillar h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.pillar p {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.pillar span {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.heritage-paragraph {
+    max-width: 1300px;
+    margin: 40px auto 0;
+    text-align: center;
+    font-size: 23px;
+    line-height: 1.7;
+    color: #222;
+    padding-bottom: 40px;
+}
+
+/* ===== WHITE CARD AFTER HERO ===== */
+/* ===== Peach background on whole site ===== */
+body {
+    background-color: #FCF0E8;
+}
+
+/* ===== White Card Wrapper After Hero ===== */
+.page-card {
+    max-width: 1300px;
+    margin: 80px auto 60px;
+    padding: 50px 40px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+    position: relative;
+    z-index: 10;
+}
+
+/* Make sure hero has clean white edge */
+.hero {
+    background-color: #ffffff;
+}
+
+/* ================= ROOTED LEARNING IN ACTION CARD ================= */
+.action-card {
+    max-width: 1300px;
+    margin: 60px auto 80px;
+    padding: 50px 40px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+}
+
+/* Title */
+.action-card .section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* Items layout */
+.action-items {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Each card */
+.action-item {
+    flex: 1;
+    text-align: center;
+}
+
+/* Image styling */
+.action-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+
+.action-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text */
+.action-item h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.action-item p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Slider dots */
+.dots {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 0 4px;
+    background-color: #bbb;
+    border-radius: 50%;
+}
+
+.dots span:nth-child(2) {
+    background-color: #555;
+}
+/* ================= LEARNERS WE NURTURE ================= */
+.nurture-card {
+    max-width: 1300px;
+    margin: 80px auto;
+    padding: 50px 60px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+}
+
+/* Title */
+.nurture-card .section-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* Content two-col layout */
+.nurture-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* LEFT — now subtitle + list stay together */
+.nurture-left {
+    flex: 1.2;
+}
+.nurture-text-wrap {
+    display: block;
+}
+
+/* Subtitle */
+.nurture-subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* List */
+.nurture-list {
+    font-size: 18px;
+    color: #222;
+    line-height: 1.7;
+    padding-left: 20px;
+}
+.nurture-list li {
+    margin-bottom: 6px;
+}
+
+/* RIGHT IMAGE */
+.nurture-image {
+    flex: 1;
+    max-width:600px;
+    max-height: 300px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.nurture-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #3A2217;
+    color: #ffffff;
+    padding: 60px 40px 20px;
+    margin-top: 100px;
+    font-size: 16px;
+}
+
+.footer-content {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* LEFT CONTACT */
+.footer-col p {
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+/* CENTER LINKS */
+.footer-col h4 {
+    margin-bottom: 12px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.footer-col.links a {
+    display: block;
+    color: #ffffff;
+    margin-bottom: 6px;
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+/* RIGHT SUBSCRIBE */
+.subscribe-box {
+    display: flex;
+    margin: 12px 0 20px;
+}
+
+.subscribe-box input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 4px 0 0 4px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.subscribe-box button {
+    padding: 8px 14px;
+    border: none;
+    background-color: #FF782A;
+    color: #ffffff;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* SOCIAL ICON placeholders */
+.social-icons span {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 18px;
+    border-radius: 4px;
+    background-color: rgba(255,255,255,0.4);
+}
+
+/* BOTTOM STRIP */
+.footer-bottom {
+    max-width: 1300px;
+    margin: auto;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.footer-bottom a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+.footer-bottom .left {
+    flex: 1;
+    text-align: left;
+}
+
+.footer-bottom .center {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-bottom .right {
+    flex: 1;
+    text-align: right;
+}
+
+/* Make footer fonts bigger */
+.footer,
+.footer p,
+.footer a,
+.footer-col h4 {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ================= HOVER EFFECTS ================= */
+
+/* Navbar links */
+.nav-links a:hover {
+    color: #FF782A;
+}
+
+/* Navbar button */
+.nav-button a:hover {
+    background-color: #30343d;
+}
+
+/* Rooted details image */
+.rooted-image:hover img {
+    opacity: 0.92;
+}
+
+/* Red Pillars */
+.pillar:hover {
+    opacity: 0.85;
+}
+
+/* Learning Action images */
+.action-image:hover img {
+    opacity: 0.92;
+}
+
+/* Learning Action item text block */
+.action-item:hover {
+    opacity: 0.88;
+}
+
+/* Slider dots */
+.dots span:hover {
+    background-color: #FF782A;
+}
+
+/* Nurture section image */
+.nurture-image:hover img {
+    opacity: 0.92;
+}
+
+/* Footer links hover */
+.footer-col.links a:hover {
+    color: #FF782A;
+}
+
+/* Subscribe button hover */
+.subscribe-box button:hover {
+    background-color: #d8661c;
+}
+
+/* Social icons */
+.social-icons span:hover {
+    background-color: rgba(255,255,255,0.7);
+}
+
+/* Footer bottom links */
+.footer-bottom a:hover {
+    color: #FF782A;
+}
+
+
+/* ================= RESPONSIVE FIXES ================= */
+
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+
+    .rooted-details,
+    .action-items,
+    .nurture-content,
+    .footer-content {
+        gap: 30px;
+    }
+
+    .pillar {
+        padding: 0 10px;
+    }
+
+    .nurture-subtitle,
+    .nurture-list {
+        font-size: 17px;
+    }
+
+}
+
+/* Large Phones & Portrait Tablets (≤ 768px) */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .nav-container {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding: 12px 20px;
+    }
+
+    .nav-links {
+        margin-top: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .rooted-details,
+    .action-items,
+    .nurture-content,
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .rooted-text,
+    .pillar,
+    .action-item,
+    .nurture-left {
+        width: 100%;
+    }
+
+    .learning-pillars {
+        background-size: cover;
+        padding: 40px 20px;
+    }
+
+    .pillar:not(:last-child) {
+        border-right: none;
+        border-bottom: 2px dotted rgba(255,255,255,0.7);
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+    .nurture-image {
+        max-width: 100%;
+        max-height: 250px;
+    }
+
+    /* Footer */
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+}
+
+/* Small Phones (≤ 500px) */
+@media (max-width: 500px) {
+
+    .hero {
+        height: auto;
+    }
+
+    .rooted-intro p,
+    .heritage-paragraph,
+    .nurture-list,
+    .action-item p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .section-title,
+    .nurture-card .section-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .subscribe-box {
+        flex-direction: column;
+    }
+
+    .subscribe-box input {
+        border-radius: 4px;
+        margin-bottom: 8px;
+    }
+
+    .subscribe-box button {
+        border-radius: 4px;
+        width: 100%;
+    }
+
+    .social-icons span {
+        margin-right: 10px;
+        width: 26px;
+        height: 26px;
+    }
+}
+
+
+
+
+
+
+
+
+
